@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0451-sort-characters-by-frequency) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/2351-first-letter-to-appear-twice) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -184,12 +185,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0451-sort-characters-by-frequency) |
 | [0680-valid-palindrome-ii](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0680-valid-palindrome-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/2351-first-letter-to-appear-twice) |
 ## Greedy
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0680-valid-palindrome-ii) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Trie
 |  |
 | ------- |
