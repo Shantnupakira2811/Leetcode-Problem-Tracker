@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
+| [0641-design-circular-deque](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0658-find-k-closest-elements) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0387-first-unique-character-in-a-string) |
+| [0641-design-circular-deque](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0641-design-circular-deque) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -248,10 +250,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0146-lru-cache) |
+| [0641-design-circular-deque](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0641-design-circular-deque) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0146-lru-cache) |
+| [0641-design-circular-deque](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0641-design-circular-deque) |
 ## Doubly-Linked List
 |  |
 | ------- |
