@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0048-rotate-image) |
+| [0070-climbing-stairs](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0189-rotate-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 ## Concurrency
@@ -304,4 +306,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0005-longest-palindromic-substring) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
