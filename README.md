@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0658-find-k-closest-elements) |
+| [0705-design-hashset](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0705-design-hashset) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1004-max-consecutive-ones-iii) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0560-subarray-sum-equals-k) |
+| [0705-design-hashset](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0705-design-hashset) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/2351-first-letter-to-appear-twice) |
 ## Divide and Conquer
@@ -260,11 +262,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0146-lru-cache) |
 | [0641-design-circular-deque](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0705-design-hashset) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0146-lru-cache) |
 | [0641-design-circular-deque](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0705-design-hashset) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -313,4 +317,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0070-climbing-stairs) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
