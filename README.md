@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0658-find-k-closest-elements) |
 | [0705-design-hashset](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0705-design-hashset) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0888-fair-candy-swap](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0888-fair-candy-swap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1004-max-consecutive-ones-iii) |
 | [1200-minimum-absolute-difference](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1200-minimum-absolute-difference) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0705-design-hashset) |
+| [0888-fair-candy-swap](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0888-fair-candy-swap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/2351-first-letter-to-appear-twice) |
 ## Divide and Conquer
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0475-heaters) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0658-find-k-closest-elements) |
+| [0888-fair-candy-swap](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0888-fair-candy-swap) |
 | [1200-minimum-absolute-difference](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1200-minimum-absolute-difference) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/2733-neither-minimum-nor-maximum) |
 ## Counting
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0475-heaters](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0475-heaters) |
 | [0658-find-k-closest-elements](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0658-find-k-closest-elements) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0888-fair-candy-swap](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0888-fair-candy-swap) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
