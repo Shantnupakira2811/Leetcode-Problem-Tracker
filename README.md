@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0189-rotate-array) |
+| [0441-arranging-coins](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0628-maximum-product-of-three-numbers) |
 ## Concurrency
 |  |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0441-arranging-coins](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0441-arranging-coins) |
 | [0475-heaters](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0475-heaters) |
 | [0658-find-k-closest-elements](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0658-find-k-closest-elements) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shantnupakira2811/Leetcode-Problem-Tracker/tree/master/0744-find-smallest-letter-greater-than-target) |
